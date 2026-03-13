@@ -1,0 +1,17 @@
+import React from 'react';
+import { type SharedValue } from 'react-native-reanimated';
+import type { RouteIndexToTabContentWidthMap, RouteIndexToTabOffsetMap, RouteIndexToTabWidthMap } from '../types/TabBar';
+type TabLayoutContext = {
+    routeIndexToTabContentWidthMap: RouteIndexToTabContentWidthMap;
+    setRouteIndexToTabContentWidthMap: React.Dispatch<React.SetStateAction<RouteIndexToTabContentWidthMap>>;
+    routeIndexToTabWidthMapSV: SharedValue<RouteIndexToTabWidthMap>;
+    routeIndexToTabOffsetMapSV: SharedValue<RouteIndexToTabOffsetMap>;
+    routeIndexToTabContentWidthMapSV: SharedValue<RouteIndexToTabContentWidthMap>;
+};
+declare const TabLayoutContext: React.Context<TabLayoutContext>;
+export declare const TabLayoutContextProvider: React.FC<{
+    children: React.ReactNode;
+}>;
+export declare const useTabLayoutContext: () => TabLayoutContext;
+export {};
+//# sourceMappingURL=TabLayout.d.ts.map

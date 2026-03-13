@@ -1,0 +1,3 @@
+import type { ScrollViewProps } from 'react-native';
+export declare const useScrollHandlers: ({ onScroll: _onScroll, onScrollEndDrag: _onScrollEndDrag, onScrollBeginDrag: _onScrollBeginDrag, onMomentumScrollEnd: _onMomentumScrollEnd, onMomentumScrollBegin: _onMomentumScrollBegin, }: Pick<ScrollViewProps, "onScroll" | "onScrollEndDrag" | "onScrollBeginDrag" | "onMomentumScrollEnd" | "onMomentumScrollBegin">) => import("react-native-reanimated").ScrollHandlerProcessed<Record<string, unknown>>;
+//# sourceMappingURL=useScrollHandlers.d.ts.map

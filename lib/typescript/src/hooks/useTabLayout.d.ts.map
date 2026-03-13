@@ -1,0 +1,1 @@
+{"version":3,"file":"useTabLayout.d.ts","sourceRoot":"","sources":["../../../../src/hooks/useTabLayout.ts"],"names":[],"mappings":"AAIA,OAAO,KAAK,EAAE,iBAAiB,EAAE,MAAM,cAAc,CAAC;AAGtD,eAAO,MAAM,kBAAkB,GAAI,OAAO,MAAM;6BAMpC,iBAAiB;CA+B5B,CAAC;AAEF,eAAO,MAAM,yBAAyB,GAAI,OAAO,MAAM;oCAiB3C,iBAAiB;CAoB5B,CAAC"}
